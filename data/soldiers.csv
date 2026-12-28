@@ -1,0 +1,10 @@
+soldier,health,weapons,ability
+Bravo (green),200,any except M24,-
+Pingvin (snow),200,any except M24,-
+Samum (desert),200,any except M24,-
+Anarhit,170,"pistol, SMG",web glove: pulls to a point up to 45 m away
+Bunker,250,"pistol, SMG, rifle",full shield: blocks frontal shots but cannot shoot
+Bumerang,230,"P17, SMG (starts with dual MP5)",broken shield: covers the body and can fire a pistol over it
+Kaktus,140,"M24, pistol","camouflage: hidden at 20 m, visible at 7 m"
+Vitamin,120,none,revives wounded teammates (hold 3 s)
+Fantom,150,"pistol, Corner Shot",camouflage cloak

@@ -1,0 +1,14 @@
+weapon,body_damage,magazine,move_speed
+AKM,35,30,0.87
+SCAR-L,32,25,0.88
+M4,28,28,0.90
+AUG,26,42,0.90
+MP5,20,40,0.95
+UZI,18,32,0.95
+M24,150,5,0.75
+M870,8 x 12 pellets,6,0.85
+Desert Eagle,50,7,0.95
+M1911,34,8,0.98
+M9,24,15,1.00
+P17,22,17,1.00
+Corner Shot,23,13,0.90
